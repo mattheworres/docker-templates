@@ -13,7 +13,7 @@
     <Category>Productivity: Tools:</Category>
     <WebUI>http://[IP]:[PORT:80]/</WebUI>
     <TemplateURL />
-    <Icon>https://docs.openenergymonitor.org/_images/myelectric_webapp.png</Icon>
+    <Icon>https://raw.githubusercontent.com/mattheworres/docker-templates/main/images/emoncms-icon.png</Icon>
     <ExtraParams />
     <PostArgs />
     <CPUset />
